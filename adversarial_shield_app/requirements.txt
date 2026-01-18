@@ -1,0 +1,6 @@
+torch
+torchvision
+foolbox
+numpy
+pillow
+streamlit
